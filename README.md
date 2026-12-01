@@ -1,13 +1,18 @@
 # Firmware description
 
 ## ZigbeeBridge_SM-011-Signed
-The following two three are used
+The following three are used
 
 - ![itead bridge](https://github.com/xsp1989/zigbeeFirmware/blob/master/Pic/Sonoff_ZigbeeBridge.png)
 
 - ![easyiot dongle](https://github.com/xsp1989/zigbeeFirmware/blob/master/Pic/ZY_ZigbeeGW.jpg)
 
 - ![zb-gw03-v1_4](Pic/zb-gw03-v1_4-front.jpg)
+
+Firmware types in this folder:
+
+- **EZSP** (Zigbee coordinator / NCP) — `firmware/ZigbeeBridge_SM-011-signed/EZSP`
+- **OpenThread RCP** (Thread Border Router radio) — `firmware/ZigbeeBridge_SM-011-signed/ot-rcp`
 
 
 ## Zigbee3.0_Dongle-NoSigned
