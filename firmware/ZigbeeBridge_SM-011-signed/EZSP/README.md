@@ -81,7 +81,7 @@ ZB-GW03 is a complete gateway, so the image is **not** written from a PC over a 
 2. Back up the Zigbee NVRAM if you want to keep the network — for EZSP images this can be done with the `bellows` NVRAM backup/restore tool.
 3. Upload the chosen image through the gateway:
    - **Tasmota** — use the Zigbee firmware upload page of the web UI and select the `.ota` file.
-   - **TCP serial passthrough** — map the ESP32 TCP ↔ UART bridge to a local serial port and send the file with an XMODEM sender.
+   - **TCP serial passthrough** — map the ESP32 TCP ↔ UART bridge to a local serial port and send the file with an XMODEM (128-byte) sender.
 4. Keep the bridge powered for the whole transfer. After the restart the coordinator runs the new firmware at 115200.
 
 ### Recovery

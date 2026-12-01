@@ -104,7 +104,7 @@ ZB-GW03 is a complete gateway, so the image is **not** written from a PC over a 
 2. Go to the Zigbee firmware upload page (present when Tasmota is built with Zigbee support).
 3. Select `ot-rcp-nsw_2.7.3.0_230400.ota` and start the upload, then wait for it to report success.
 
-Tasmota stops the radio, activates the Gecko Bootloader, transfers the image with XMODEM over the internal UART and restarts the radio.
+Tasmota stops the radio, activates the Gecko Bootloader, transfers the image with XMODEM (128-byte) over the internal UART and restarts the radio.
 
 #### Option B — TCP serial passthrough
 
@@ -116,7 +116,7 @@ Tasmota stops the radio, activates the Gecko Bootloader, transfers the image wit
    socat pty,link=/dev/ttyRCP,raw,echo=0 tcp:<bridge-ip>:<port>
    ```
 
-4. Send the file to `/dev/ttyRCP` with any XMODEM-1K sender, or with a flasher tool that accepts a `socket://<bridge-ip>:<port>` URL.
+4. Send the file to `/dev/ttyRCP` with an XMODEM (128-byte) sender, or with a flasher tool that accepts a `socket://<bridge-ip>:<port>` URL.
 
 Either way, the radio runs the new application at the baud rate compiled into it — 230400 — so the gateway and the OTBR host must use 230400 to talk to it afterwards.
 
